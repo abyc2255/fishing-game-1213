@@ -1,3 +1,8 @@
+// Lantern Tide hand-in (Node 22, standard library only): copies the night-fishing
+// game and its four real-render screenshots beside this file into the output and
+// writes the dossier the judge reads, so the creel log, shop and tension reel in
+// game/index.html are exactly what gets judged. The game itself is one static
+// canvas page with no network request and no build step.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
